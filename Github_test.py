@@ -1,4 +1,5 @@
 # hello github i'm MRH
+print("wellcome the Github")
 # python
 GitHub = "MRH"
 Number_1 = int(input("Enter the Number 1 :"))
